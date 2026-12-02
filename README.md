@@ -231,6 +231,7 @@
 - [Bruno Simon Portfolio](https://bruno-simon.com) - The legendary Three.js portfolio.
 - [Active Theory](https://activetheory.net) - Studio known for immersive WebGL work.
 - [Lusion](https://lusion.co) - Award-winning creative studio using Three.js.
+- [Warship Workshop](https://antgames.ai/play/warship-workshop/) - Free 3D warship builder and space auto battler built with Three.js / WebGL2 (289 parts, 30 hulls, 1000-place ladder).
 
 ---
 
