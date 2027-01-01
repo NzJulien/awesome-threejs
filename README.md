@@ -178,6 +178,7 @@
 - [threejs-starter](https://github.com/brunosimon/threejs-starter) - Bruno Simon's starter template.
 - [r3f-starter](https://github.com/pmndrs/react-three-next) - React Three Fiber + Next.js starter.
 - [3d-game-starter](https://github.com/nicktarnold/3d-game-starter) - Game-focused starter with physics.
+- [Web3D Kit](https://github.com/mkostoev10-hue/web3d-kit) - Three.js product page starter with six editable scenes and static ZIP export.
 
 ---
 
